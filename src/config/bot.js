@@ -647,12 +647,5 @@ export function getRandomColor() {
   );
   return colors[Math.floor(Math.random() * colors.length)];
 } 
-const { ActivityType } = require('discord.js');
-
-client.once('ready', () => {
-    client.user.setActivity('Bluewater Flight • Fly with us! ✈️', {
-        type: ActivityType.Playing
-    });
-});
 
 export default botConfig;
