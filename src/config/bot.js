@@ -25,7 +25,7 @@ export const botConfig = {
       {
         name: "Custom Status", // required by Discord API, not shown in the client
         state: "Helping The Skies Of The Bluewater Discord Server.",     // this is what people actually see
-        type: 4,               // Custom
+        type: 4, Flying Around The Bluewater Discord Sever.               // Custom
       },
     ],
   },
